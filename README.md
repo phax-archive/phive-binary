@@ -7,6 +7,10 @@
 > If this project saved you some time or made your day a little easier, a star would mean a lot — it helps others find it too.
 <!-- ph-badge-end -->
 
+**This project moved into [phive](https://github.com/phax/phive) as the module `phive-binary` (since phive v13.0.2).
+The Maven coordinates `com.helger.phive:phive-binary` are unchanged; the version continues with the phive version line (13.0.2, after 0.3.0 here).
+This repository is no longer maintained - please report issues and send pull requests to https://github.com/phax/phive.**
+
 A validation library for binary formats inspired by phive.
 The goal of the library is to make sure, that certain binary file types can be checked for validity based on either file extension or MIME Type.
 
@@ -45,8 +49,9 @@ Add the following to your pom.xml to use this artifact, replacing `x.y.z` with t
 
 # News and Noteworthy
 
-v0.3.1 - work in progress
+v0.3.1 - not released
 * Removed OSGI bundling
+* Moved into [phive](https://github.com/phax/phive) as module `phive-binary` - continued there with v13.0.2
 
 v0.3.0 - 2025-11-16
 * Updated to ph-commons 12.1.0
